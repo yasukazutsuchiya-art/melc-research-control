@@ -1,0 +1,3 @@
+# Copy this file to private-terms.txt and replace these fictional examples.
+example-internal-project
+example-customer-name

@@ -1,0 +1,13 @@
+private-terms.txt
+*.log
+*.log.old
+*.err
+*.pid
+__pycache__/
+*.pyc
+node_modules/
+.env
+local.auth
+client.key
+client.pem
+*.bak*
